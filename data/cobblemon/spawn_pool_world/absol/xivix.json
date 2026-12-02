@@ -5,8 +5,8 @@
     "spawns": [
         {
 
-            "id": "xivix_absol-absol-1",
-            "pokemon": "absol xivix_absol",
+            "id": "xivix-absol-1",
+            "pokemon": "absol xivix",
             "presets": [
               "natural",
               "wild"

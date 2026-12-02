@@ -1,0 +1,13 @@
+{
+    "species": "cobblemon:absol",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["xivix"],
+            "poser": "cobblemon:absol",
+            "model": "cobblemon:xivix.geo",
+            "texture": "cobblemon:textures/pokemon/absol/xivix.png",
+            "layers": []
+        }
+    ]
+}

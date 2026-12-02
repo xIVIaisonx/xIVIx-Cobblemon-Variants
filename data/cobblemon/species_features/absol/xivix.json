@@ -1,6 +1,6 @@
 {
     "type": "flag",
-    "keys": ["xivix_absol"],
+    "keys": ["xivix"],
     "isAspect": true,
     "default": false
 }
