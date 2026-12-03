@@ -1,0 +1,6 @@
+{
+    "type": "flag",
+    "keys": ["blib"],
+    "isAspect": true,
+    "default": false
+}

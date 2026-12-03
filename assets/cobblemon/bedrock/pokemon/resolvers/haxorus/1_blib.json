@@ -1,0 +1,13 @@
+{
+    "species": "cobblemon:haxorus",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["blib"],
+            "poser": "cobblemon:haxorus",
+            "model": "cobblemon:blib.geo",
+            "texture": "cobblemon:textures/pokemon/haxorus/blib.png",
+            "layers": []
+        }
+    ]
+}
