@@ -1,0 +1,6 @@
+{
+    "type": "flag",
+    "keys": ["present"],
+    "isAspect": true,
+    "default": false
+}

@@ -1,0 +1,13 @@
+{
+    "species": "cobblemon:axew",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["blib"],
+            "poser": "cobblemon:axew",
+            "model": "cobblemon:blib_0.geo",
+            "texture": "cobblemon:textures/pokemon/axew/blib.png",
+            "layers": []
+        }
+    ]
+}

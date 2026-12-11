@@ -5,7 +5,7 @@
         {
             "aspects": ["xivix"],
             "poser": "cobblemon:absol",
-            "model": "cobblemon:xivix.geo",
+            "model": "cobblemon:xivix_0.geo",
             "texture": "cobblemon:textures/pokemon/absol/xivix.png",
             "layers": []
         }

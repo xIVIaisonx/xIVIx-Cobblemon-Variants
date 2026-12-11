@@ -1,0 +1,13 @@
+{
+    "species": "cobblemon:voltorb",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["ornament"],
+            "poser": "cobblemon:voltorb",
+            "model": "cobblemon:ornament_0.geo",
+            "texture": "cobblemon:textures/pokemon/voltorb/ornament.png",
+            "layers": []
+        }
+    ]
+}

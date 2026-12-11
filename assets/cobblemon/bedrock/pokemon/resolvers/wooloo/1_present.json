@@ -1,0 +1,13 @@
+{
+    "species": "cobblemon:wooloo",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["present"],
+            "poser": "cobblemon:wooloo",
+            "model": "cobblemon:present_0.geo",
+            "texture": "cobblemon:textures/pokemon/wooloo/present.png",
+            "layers": []
+        }
+    ]
+}

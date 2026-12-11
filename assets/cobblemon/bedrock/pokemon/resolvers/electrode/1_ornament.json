@@ -1,0 +1,13 @@
+{
+    "species": "cobblemon:electrode",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["ornament"],
+            "poser": "cobblemon:electrode",
+            "model": "cobblemon:ornament_1.geo",
+            "texture": "cobblemon:textures/pokemon/electrode/ornament.png",
+            "layers": []
+        }
+    ]
+}

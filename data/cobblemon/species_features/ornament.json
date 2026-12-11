@@ -1,0 +1,6 @@
+{
+    "type": "flag",
+    "keys": ["ornament"],
+    "isAspect": true,
+    "default": false
+}

@@ -13,15 +13,18 @@
             ],
             "type": "pokemon",
             "context": "grounded",
-            "bucket": "rare",
-            "level": "22-47",
-            "weight": 12.0,
+            "bucket": "ultra-rare",
+            "level": "48-54",
+            "weight": 0.2,
+            "weightMultiplier": {
+                "multiplier": 2.0,
+                "condition": {
+                    "isPokeSnack": true
+                }
+            },
             "condition": {
-                "canSeeSky": true,
                 "biomes": [
-                    "#cobblemon:is_mountain",
-                    "#cobblemon:is_snowy_forest",
-                    "#cobblemon:is_taiga"
+                    "#cobblemon:is_mountain"
                 ]
             }
         }

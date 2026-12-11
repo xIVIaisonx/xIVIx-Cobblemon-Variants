@@ -1,0 +1,13 @@
+{
+    "species": "cobblemon:fraxure",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["blib"],
+            "poser": "cobblemon:fraxure",
+            "model": "cobblemon:blib_1.geo",
+            "texture": "cobblemon:textures/pokemon/fraxure/blib.png",
+            "layers": []
+        }
+    ]
+}

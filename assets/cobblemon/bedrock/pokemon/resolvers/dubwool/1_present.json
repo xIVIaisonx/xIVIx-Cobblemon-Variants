@@ -1,0 +1,13 @@
+{
+    "species": "cobblemon:dubwool",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["present"],
+            "poser": "cobblemon:dubwool",
+            "model": "cobblemon:present_1.geo",
+            "texture": "cobblemon:textures/pokemon/dubwool/present.png",
+            "layers": []
+        }
+    ]
+}
