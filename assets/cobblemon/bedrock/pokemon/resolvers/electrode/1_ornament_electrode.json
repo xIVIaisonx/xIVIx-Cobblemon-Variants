@@ -5,8 +5,8 @@
         {
             "aspects": ["ornament"],
             "poser": "cobblemon:electrode",
-            "model": "cobblemon:ornament_1.geo",
-            "texture": "cobblemon:textures/pokemon/electrode/ornament.png",
+            "model": "cobblemon:ornament_electrode.geo",
+            "texture": "cobblemon:textures/pokemon/electrode/ornament_electrode.png",
             "layers": []
         }
     ]

@@ -5,7 +5,7 @@
     "spawns": [
         {
 
-            "id": "ornament-voltorb-1",
+            "id": "ornament_voltorb-voltorb-1",
             "pokemon": "voltorb ornament",
             "presets": [
               "natural",

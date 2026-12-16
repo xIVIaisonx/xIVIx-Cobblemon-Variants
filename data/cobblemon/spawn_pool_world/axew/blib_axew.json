@@ -5,17 +5,17 @@
     "spawns": [
         {
 
-            "id": "xivix-absol-1",
-            "pokemon": "absol xivix",
+            "id": "blib_axew-axew-1",
+            "pokemon": "axew blib",
             "presets": [
               "natural",
               "wild"
             ],
             "type": "pokemon",
             "context": "grounded",
-            "bucket": "rare",
-            "level": "22-47",
-            "weight": 12.0,
+            "bucket": "ultra-rare",
+            "level": "7-32",
+            "weight": 0.5,
             "weightMultiplier": {
                 "multiplier": 2.0,
                 "condition": {
@@ -23,11 +23,8 @@
                 }
             },
             "condition": {
-                "canSeeSky": true,
                 "biomes": [
-                    "#cobblemon:is_mountain",
-                    "#cobblemon:is_snowy_forest",
-                    "#cobblemon:is_taiga"
+                    "#cobblemon:is_mountain"
                 ]
             }
         }

@@ -5,16 +5,16 @@
     "spawns": [
         {
 
-            "id": "present-dubwool-1",
-            "pokemon": "dubwool present",
+            "id": "present_wooloo-wooloo-1",
+            "pokemon": "wooloo present",
             "presets": [
               "natural"
             ],
             "type": "pokemon",
             "context": "grounded",
             "bucket": "common",
-            "level": "24-49",
-            "weight": 0.7,
+            "level": "2-27",
+            "weight": 1,
             "weightMultipliers": [
                 {
                     "multiplier": 0.25,

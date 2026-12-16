@@ -5,8 +5,8 @@
         {
             "aspects": ["blib"],
             "poser": "cobblemon:haxorus",
-            "model": "cobblemon:blib_2.geo",
-            "texture": "cobblemon:textures/pokemon/haxorus/blib.png",
+            "model": "cobblemon:blib_haxorus.geo",
+            "texture": "cobblemon:textures/pokemon/haxorus/blib_haxorus.png",
             "layers": []
         }
     ]

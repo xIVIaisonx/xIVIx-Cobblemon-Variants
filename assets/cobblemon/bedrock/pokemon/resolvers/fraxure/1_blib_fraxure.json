@@ -5,8 +5,8 @@
         {
             "aspects": ["blib"],
             "poser": "cobblemon:fraxure",
-            "model": "cobblemon:blib_1.geo",
-            "texture": "cobblemon:textures/pokemon/fraxure/blib.png",
+            "model": "cobblemon:blib_fraxure.geo",
+            "texture": "cobblemon:textures/pokemon/fraxure/blib_fraxure.png",
             "layers": []
         }
     ]

@@ -5,7 +5,7 @@
     "spawns": [
         {
 
-            "id": "blib-fraxure-1",
+            "id": "blib_fraxure-fraxure-1",
             "pokemon": "fraxure blib",
             "presets": [
               "natural",

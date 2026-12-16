@@ -5,26 +5,25 @@
     "spawns": [
         {
 
-            "id": "ornament-electrode-1",
-            "pokemon": "electrode ornament",
+            "id": "present_dubwool-dubwool-1",
+            "pokemon": "dubwool present",
             "presets": [
-              "natural",
-              "urban"
+              "natural"
             ],
             "type": "pokemon",
             "context": "grounded",
             "bucket": "common",
-            "level": "30-49",
-            "weight": 0.6,
+            "level": "24-49",
+            "weight": 0.7,
             "weightMultipliers": [
                 {
-                    "multiplier": 5.0,
+                    "multiplier": 0.25,
                     "condition": {
-                        "isThundering": true
+                        "timeRange": "night"
                     }
                 },
                 {
-                    "multiplier": 1.5,
+                    "multiplier": 2.0,
                     "condition": {
                         "isPokeSnack": true
                     }
@@ -34,7 +33,8 @@
             "condition": {
                 "canSeeSky": true,
                 "biomes": [
-                    "#cobblemon:is_overworld"
+                    "#cobblemon:is_mountain",
+                    "#cobblemon:is_plains"
                 ]
             }
         }

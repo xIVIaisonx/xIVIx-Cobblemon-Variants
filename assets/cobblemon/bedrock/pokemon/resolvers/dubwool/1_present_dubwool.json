@@ -5,8 +5,8 @@
         {
             "aspects": ["present"],
             "poser": "cobblemon:dubwool",
-            "model": "cobblemon:present_1.geo",
-            "texture": "cobblemon:textures/pokemon/dubwool/present.png",
+            "model": "cobblemon:present_dubwool.geo",
+            "texture": "cobblemon:textures/pokemon/dubwool/present_dubwool.png",
             "layers": []
         }
     ]

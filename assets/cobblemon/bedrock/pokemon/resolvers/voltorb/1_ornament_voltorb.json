@@ -5,8 +5,8 @@
         {
             "aspects": ["ornament"],
             "poser": "cobblemon:voltorb",
-            "model": "cobblemon:ornament_0.geo",
-            "texture": "cobblemon:textures/pokemon/voltorb/ornament.png",
+            "model": "cobblemon:ornament_voltorb.geo",
+            "texture": "cobblemon:textures/pokemon/voltorb/ornament_voltorb.png",
             "layers": []
         }
     ]

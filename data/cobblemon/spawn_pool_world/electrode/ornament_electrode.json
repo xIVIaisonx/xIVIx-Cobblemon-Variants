@@ -5,25 +5,26 @@
     "spawns": [
         {
 
-            "id": "present-wooloo-1",
-            "pokemon": "wooloo present",
+            "id": "ornament_electrode-electrode-1",
+            "pokemon": "electrode ornament",
             "presets": [
-              "natural"
+              "natural",
+              "urban"
             ],
             "type": "pokemon",
             "context": "grounded",
             "bucket": "common",
-            "level": "2-27",
-            "weight": 1,
+            "level": "30-49",
+            "weight": 0.6,
             "weightMultipliers": [
                 {
-                    "multiplier": 0.25,
+                    "multiplier": 5.0,
                     "condition": {
-                        "timeRange": "night"
+                        "isThundering": true
                     }
                 },
                 {
-                    "multiplier": 2.0,
+                    "multiplier": 1.5,
                     "condition": {
                         "isPokeSnack": true
                     }
@@ -33,8 +34,7 @@
             "condition": {
                 "canSeeSky": true,
                 "biomes": [
-                    "#cobblemon:is_mountain",
-                    "#cobblemon:is_plains"
+                    "#cobblemon:is_overworld"
                 ]
             }
         }
