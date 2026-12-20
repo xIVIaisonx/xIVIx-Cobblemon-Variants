@@ -4,7 +4,6 @@
     "neededUninstalledMods": [],
     "spawns": [
         {
-
             "id": "blib_axew-axew-1",
             "pokemon": "axew blib",
             "presets": [
@@ -15,7 +14,7 @@
             "context": "grounded",
             "bucket": "ultra-rare",
             "level": "7-32",
-            "weight": 0.5,
+            "weight": 0.30,
             "weightMultiplier": {
                 "multiplier": 2.0,
                 "condition": {

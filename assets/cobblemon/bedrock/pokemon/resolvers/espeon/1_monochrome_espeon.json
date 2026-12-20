@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:espeon",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["monochrome"],
+            "texture": "cobblemon:textures/pokemon/espeon/monochrome_espeon.png",
+            "layers": []
+        }
+    ]
+}

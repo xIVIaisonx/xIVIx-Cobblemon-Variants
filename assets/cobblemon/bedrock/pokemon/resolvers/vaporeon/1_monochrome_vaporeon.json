@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:vaporeon",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["monochrome"],
+            "texture": "cobblemon:textures/pokemon/vaporeon/monochrome_vaporeon.png",
+            "layers": []
+        }
+    ]
+}

@@ -4,7 +4,6 @@
     "neededUninstalledMods": [],
     "spawns": [
         {
-
             "id": "blib_haxorus-haxorus-1",
             "pokemon": "haxorus blib",
             "presets": [
@@ -15,7 +14,7 @@
             "context": "grounded",
             "bucket": "ultra-rare",
             "level": "48-54",
-            "weight": 0.2,
+            "weight": 0.02,
             "weightMultiplier": {
                 "multiplier": 2.0,
                 "condition": {

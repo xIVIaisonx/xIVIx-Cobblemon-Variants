@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:sylveon",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["monochrome"],
+            "texture": "cobblemon:textures/pokemon/sylveon/monochrome_sylveon.png",
+            "layers": []
+        }
+    ]
+}

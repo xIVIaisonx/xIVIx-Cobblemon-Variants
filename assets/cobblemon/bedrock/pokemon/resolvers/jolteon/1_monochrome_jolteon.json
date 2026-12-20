@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:jolteon",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["monochrome"],
+            "texture": "cobblemon:textures/pokemon/jolteon/monochrome_jolteon.png",
+            "layers": []
+        }
+    ]
+}

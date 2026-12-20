@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:leafeon",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["monochrome"],
+            "texture": "cobblemon:textures/pokemon/leafeon/monochrome_leafeon.png",
+            "layers": []
+        }
+    ]
+}

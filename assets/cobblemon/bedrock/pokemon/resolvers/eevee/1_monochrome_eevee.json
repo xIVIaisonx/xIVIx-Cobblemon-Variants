@@ -1,0 +1,16 @@
+{
+    "species": "cobblemon:eevee",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["monochrome"],
+            "texture": "cobblemon:textures/pokemon/eevee/monochrome_eevee.png",
+            "layers": []
+        },
+        {
+            "aspects": ["monochrome", "female"],
+            "texture": "cobblemon:textures/pokemon/eevee/monochrome_eevee.png",
+            "layers": []
+        }
+    ]
+}

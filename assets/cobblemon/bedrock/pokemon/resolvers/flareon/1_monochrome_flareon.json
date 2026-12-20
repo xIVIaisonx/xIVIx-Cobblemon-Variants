@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:flareon",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["monochrome"],
+            "texture": "cobblemon:textures/pokemon/flareon/monochrome_flareon.png",
+            "layers": []
+        }
+    ]
+}

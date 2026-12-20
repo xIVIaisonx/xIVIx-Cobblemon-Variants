@@ -1,0 +1,4 @@
+{
+    "pokemon": ["eevee", "vaporeon", "jolteon", "flareon", "espeon", "umbreon", "leafeon", "glaceon", "sylveon"],
+    "features": ["monochrome"]
+}

@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:glaceon",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["monochrome"],
+            "texture": "cobblemon:textures/pokemon/glaceon/monochrome_glaceon.png",
+            "layers": []
+        }
+    ]
+}
