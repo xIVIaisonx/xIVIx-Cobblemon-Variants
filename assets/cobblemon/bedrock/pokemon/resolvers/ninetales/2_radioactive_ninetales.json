@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:ninetales",
+    "order": 2,
+    "variations": [
+        {
+            "aspects": ["radioactive"],
+            "texture": "cobblemon:textures/pokemon/ninetales/radioactive_ninetales.png",
+            "layers": []
+        }
+    ]
+}

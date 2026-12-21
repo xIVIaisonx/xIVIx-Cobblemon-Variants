@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:metapod",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["bioluminescent"],
+            "texture": "cobblemon:textures/pokemon/metapod/bioluminescent_metapod.png",
+            "layers": []
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "type": "flag",
+    "keys": ["radioactive"],
+    "isAspect": true,
+    "default": false
+}

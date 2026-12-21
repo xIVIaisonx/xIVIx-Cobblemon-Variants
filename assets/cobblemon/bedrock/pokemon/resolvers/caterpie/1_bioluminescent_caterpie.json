@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:caterpie",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["bioluminescent"],
+            "texture": "cobblemon:textures/pokemon/caterpie/bioluminescent_caterpie.png",
+            "layers": []
+        }
+    ]
+}

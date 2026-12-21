@@ -1,0 +1,6 @@
+{
+    "type": "flag",
+    "keys": ["bioluminescent"],
+    "isAspect": true,
+    "default": false
+}

@@ -1,0 +1,16 @@
+{
+    "species": "cobblemon:butterfree",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["bioluminescent"],
+            "texture": "cobblemon:textures/pokemon/butterfree/bioluminescent_butterfree.png",
+            "layers": []
+        },
+        {
+            "aspects": ["bioluminescent", "female"],
+            "texture": "cobblemon:textures/pokemon/butterfree/bioluminescent_butterfree.png",
+            "layers": []
+        }
+    ]
+}

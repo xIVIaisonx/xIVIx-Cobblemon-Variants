@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:vulpix",
+    "order": 2,
+    "variations": [
+        {
+            "aspects": ["radioactive"],
+            "texture": "cobblemon:textures/pokemon/vulpix/radioactive_vulpix.png",
+            "layers": []
+        }
+    ]
+}
