@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:arcanine",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["noir"],
+            "texture": "cobblemon:textures/pokemon/arcanine/noir_arcanine.png",
+            "layers": []
+        }
+    ]
+}

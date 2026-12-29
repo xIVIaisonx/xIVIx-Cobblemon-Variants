@@ -1,0 +1,6 @@
+{
+    "type": "flag",
+    "keys": ["noir"],
+    "isAspect": true,
+    "default": false
+}

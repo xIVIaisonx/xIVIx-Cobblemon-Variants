@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:bonsly",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["bioluminescent"],
+            "texture": "cobblemon:textures/pokemon/bonsly/bioluminescent_bonsly.png",
+            "layers": []
+        }
+    ]
+}

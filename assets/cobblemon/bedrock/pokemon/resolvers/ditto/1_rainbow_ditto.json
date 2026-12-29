@@ -1,0 +1,45 @@
+{
+    "species": "cobblemon:ditto",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["rainbow"],
+            "texture": "cobblemon:textures/pokemon/ditto/rainbow_ditto1.png",
+            "layers": [
+                {
+                    "name": "rainbow_cycle",
+                    "texture": {
+                        "frames": [
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto1.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto2.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto3.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto4.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto5.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto6.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto7.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto8.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto9.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto10.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto11.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto12.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto13.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto14.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto15.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto16.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto17.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto18.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto19.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto20.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto21.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto22.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto23.png",
+                            "cobblemon:textures/pokemon/ditto/rainbow_ditto24.png"
+                        ],
+                        "fps": 9,
+                        "loop": true
+                    }
+                }
+            ]
+        }
+    ]
+}

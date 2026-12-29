@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:hakamoo",
+    "order": 2,
+    "variations": [
+        {
+            "aspects": ["crimson"],
+            "texture": "cobblemon:textures/pokemon/hakamoo/crimson_hakamoo.png",
+            "layers": []
+        }
+    ]
+}

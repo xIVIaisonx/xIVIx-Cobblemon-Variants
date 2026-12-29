@@ -1,0 +1,6 @@
+{
+    "type": "flag",
+    "keys": ["crimson"],
+    "isAspect": true,
+    "default": false
+}

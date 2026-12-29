@@ -1,0 +1,11 @@
+{
+    "displayName": "Custom Variant Spawn Weight Multiplier",
+    "enabled": "true",
+    "components": [
+        {
+            "type": "weight",
+            "spawnSelector": "t.found = 0; for_each(t.label, v.spawn.labels, { t.label == 'xivix_normal' ? { t.found = 1; }; }); return t.found;",
+            "weight": "v.weight / 100.0"
+        }
+    ]
+}

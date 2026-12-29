@@ -1,0 +1,127 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "monochrome_sylveon-sylveon-1",
+            "pokemon": "sylveon monochrome",
+            "labels": [
+                "xivix_normal"
+            ],
+            "presets": [
+              "natural"
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "ultra-rare",
+            "level": "28-53",
+            "weight": 24.0,
+            "weightMultiplier": {
+                "multiplier": 1.0,
+                "condition": {
+                    "isPokeSnack": true
+                }
+            },
+            "condition": {
+                "canSeeSky": true,
+                "biomes": [
+                    "#cobblemon:is_floral",
+                    "#cobblemon:is_magical",
+                    "aether:skyroot_grove",
+                    "aether:skyroot_meadow"
+                ]
+            },
+            "anticondition": {
+                "biomes": [
+                    "#cobblemon:is_spooky"
+                ]
+            }
+        },
+        {
+            "id": "monochrome_sylveon-sylveon-2",
+            "pokemon": "sylveon monochrome",
+            "labels": [
+                "xivix_normal"
+            ],
+            "presets": [
+              "natural",
+              "urban"
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "uncommon",
+            "level": "28-53",
+            "weight": 0.16,
+            "weightMultiplier": {
+                "multiplier": 1.0,
+                "condition": {
+                    "isPokeSnack": true
+                }
+            },
+            "condition": {
+                "canSeeSky": true,
+                "biomes": [
+                    "#cobblemon:is_overworld"
+                ]
+            }
+        },
+        {
+            "id": "monochrome_sylveon-sylveon-3",
+            "pokemon": "sylveon monochrome",
+            "labels": [
+                "xivix_normal"
+            ],
+            "presets": [
+              "natural"
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "uncommon",
+            "level": "28-53",
+            "weight": 0.16,
+            "weightMultiplier": {
+                "multiplier": 1.0,
+                "condition": {
+                    "isPokeSnack": true
+                }
+            },
+            "condition": {
+                "canSeeSky": true,
+                "biomes": [
+                    "#cobblemon:is_overworld"
+                ],
+                "structures": [
+                    "#cobblemon:spawns/is_civilization"
+                ]
+            }
+        },
+        {
+            "id": "monochrome_sylveon-sylveon-4",
+            "pokemon": "sylveon monochrome",
+            "labels": [
+                "xivix_normal"
+            ],
+            "presets": [
+              "mansion"
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "uncommon",
+            "level": "28-53",
+            "weight": 0.8,
+            "weightMultiplier": {
+                "multiplier": 1.0,
+                "condition": {
+                    "isPokeSnack": true
+                }
+            },
+            "condition": {
+                "canSeeSky": false,
+                "biomes": [
+                    "#cobblemon:is_overworld"
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "species": "cobblemon:growlithe",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["noir"],
+            "texture": "cobblemon:textures/pokemon/growlithe/noir_growlithe.png",
+            "layers": []
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "species": "cobblemon:sudowoodo",
+    "order": 1,
+    "variations": [
+        {
+            "aspects": ["bioluminescent"],
+            "texture": "cobblemon:textures/pokemon/sudowoodo/bioluminescent_sudowoodo.png",
+            "layers": []
+        },
+        {
+            "aspects": ["bioluminescent", "female"],
+            "texture": "cobblemon:textures/pokemon/sudowoodo/bioluminescent_sudowoodo.png",
+            "layers": []
+        }
+    ]
+}

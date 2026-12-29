@@ -1,0 +1,63 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "crimson_jangmoo-jangmoo-1",
+            "pokemon": "jangmoo crimson",
+            "labels": [
+                "xivix_normal"
+            ],
+            "presets": [
+              "natural",
+              "wild"
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "ultra-rare",
+            "level": "5-30",
+            "weight": 30.0,
+            "weightMultiplier": {
+                "multiplier": 2.0,
+                "condition": {
+                    "isPokeSnack": true
+                }
+            },
+            "condition": {
+                "biomes": [
+                    "#cobblemon:is_jungle"
+                ],
+                "minY": 0
+            }
+        },
+        {
+            "id": "crimson_jangmoo-jangmoo-2",
+            "pokemon": "jangmoo crimson",
+            "labels": [
+                "xivix_normal"
+            ],
+            "presets": [
+              "natural",
+              "wild"
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "rare",
+            "level": "5-30",
+            "weight": 37.5,
+            "weightMultiplier": {
+                "multiplier": 2.0,
+                "condition": {
+                    "isPokeSnack": true
+                }
+            },
+            "condition": {
+                "biomes": [
+                    "#cobblemon:is_tropical_island"
+                ],
+                "minY": 0
+            }
+        }
+    ]
+}

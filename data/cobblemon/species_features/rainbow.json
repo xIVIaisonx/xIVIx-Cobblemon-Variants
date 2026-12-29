@@ -1,0 +1,6 @@
+{
+    "type": "flag",
+    "keys": ["rainbow"],
+    "isAspect": true,
+    "default": false
+}
